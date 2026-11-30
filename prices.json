@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T10:45:16.541788+08:00",
-  "generated_at_display": "2026/11/29 10:45（台灣時間）",
+  "generated_at": "2026-11-30T11:03:48.733171+08:00",
+  "generated_at_display": "2026/11/30 11:03（台灣時間）",
   "source": "shop.petpark.com.tw",
   "count": 28,
   "listed": 18,
@@ -190,12 +190,12 @@
       "error": "HTTP Error 404: Not Found"
     },
     "wp008960": {
-      "sale": 1688,
+      "sale": 1980,
       "orig": 25216,
       "stock": "in",
       "qty": null,
-      "prev_sale": 1980,
-      "last_change": "2026/11/26",
+      "prev_sale": 1688,
+      "last_change": "2026/11/30",
       "listed": true,
       "category": "fountain",
       "title": "Peile 水分子智能飲水機 2.2L",
