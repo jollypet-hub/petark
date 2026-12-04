@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04T05:17:00.885688+08:00",
-  "generated_at_display": "2026/12/04 05:17（台灣時間）",
+  "generated_at": "2026-12-04T18:53:21.223970+08:00",
+  "generated_at_display": "2026/12/04 18:53（台灣時間）",
   "source": "shop.petpark.com.tw",
   "count": 28,
-  "listed": 18,
-  "delisted": 10,
+  "listed": 16,
+  "delisted": 12,
   "ok": 26,
   "fail": 2,
   "items": {
@@ -59,11 +59,11 @@
     "wp008434": {
       "sale": 5888,
       "orig": 12848,
-      "stock": "in",
+      "stock": "out",
       "qty": null,
       "prev_sale": 5588,
       "last_change": "2026/11/21",
-      "listed": true,
+      "listed": false,
       "category": "feeder",
       "title": "Petkit 雙子星 攝影版",
       "stale": false
@@ -252,11 +252,11 @@
     "wp012155": {
       "sale": 1599,
       "orig": 24787,
-      "stock": "in",
+      "stock": "out",
       "qty": null,
       "prev_sale": null,
       "last_change": null,
-      "listed": true,
+      "listed": false,
       "category": "fountain",
       "title": "PetSnowy snow 智能飲水機",
       "stale": false
