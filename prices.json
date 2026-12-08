@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T10:57:20.714551+08:00",
-  "generated_at_display": "2026/12/07 10:57（台灣時間）",
+  "generated_at": "2026-12-08T15:22:15.801979+08:00",
+  "generated_at_display": "2026/12/08 15:22（台灣時間）",
   "source": "shop.petpark.com.tw",
   "count": 28,
   "listed": 16,
@@ -143,7 +143,7 @@
     "wp001388": {
       "sale": 1370,
       "orig": 25252,
-      "stock": "out",
+      "stock": "in",
       "qty": null,
       "prev_sale": null,
       "last_change": null,
@@ -264,7 +264,7 @@
     "wp012213": {
       "sale": 1990,
       "orig": 25174,
-      "stock": "out",
+      "stock": "in",
       "qty": null,
       "prev_sale": null,
       "last_change": null,
@@ -301,11 +301,11 @@
     "wp019640": {
       "sale": 2380,
       "orig": 42827,
-      "stock": "out",
+      "stock": "in",
       "qty": null,
       "prev_sale": null,
       "last_change": null,
-      "listed": false,
+      "listed": true,
       "category": "fountain",
       "title": "petsee S1 Pro 雙無線飲水機",
       "stale": false
@@ -325,11 +325,11 @@
     "wp013007": {
       "sale": 15960,
       "orig": 25153,
-      "stock": "in",
+      "stock": "out",
       "qty": null,
       "prev_sale": 12888,
       "last_change": "2026/11/21",
-      "listed": true,
+      "listed": false,
       "category": "litter",
       "title": "Petkit MAX2 標準版",
       "stale": false
