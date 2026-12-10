@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T14:18:33.654297+08:00",
-  "generated_at_display": "2026/12/09 14:18（台灣時間）",
+  "generated_at": "2026-12-10T18:05:39.491999+08:00",
+  "generated_at_display": "2026/12/10 18:05（台灣時間）",
   "source": "shop.petpark.com.tw",
   "count": 29,
-  "listed": 20,
-  "delisted": 9,
+  "listed": 18,
+  "delisted": 11,
   "ok": 27,
   "fail": 2,
   "items": {
@@ -80,6 +80,18 @@
       "title": "PetSnowy snow 智能餵食器",
       "stale": false
     },
+    "wp012212": {
+      "sale": 2790,
+      "orig": 25177,
+      "stock": "in",
+      "qty": null,
+      "prev_sale": null,
+      "last_change": null,
+      "listed": true,
+      "category": "feeder",
+      "title": "Homerun&#x970D;&#x66FC;&#x20;&#x5BF5;&#x7269;&#x9935;&#x98DF;&#x5668;&#x28;&#x9676;&#x74F7;&#x29;&#x28;23.1&#x2A;19.5&#x2A;45.9&#x516C;&#x5206;&#x29;",
+      "stale": false
+    },
     "wp015686": {
       "sale": 12900,
       "orig": 33122,
@@ -123,7 +135,7 @@
       "qty": null,
       "prev_sale": null,
       "last_change": null,
-      "listed": false,
+      "listed": true,
       "category": "fountain",
       "title": "carno 倉鼠飲水器 LS110",
       "stale": false
@@ -240,11 +252,11 @@
     "wp011970": {
       "sale": 5585,
       "orig": 25183,
-      "stock": "in",
+      "stock": "out",
       "qty": null,
       "prev_sale": 3688,
       "last_change": "2026/11/21",
-      "listed": true,
+      "listed": false,
       "category": "fountain",
       "title": "Petkit MAX 真無線",
       "stale": false
@@ -325,11 +337,11 @@
     "wp013007": {
       "sale": 15960,
       "orig": 25153,
-      "stock": "in",
+      "stock": "out",
       "qty": null,
       "prev_sale": 12888,
       "last_change": "2026/11/21",
-      "listed": true,
+      "listed": false,
       "category": "litter",
       "title": "Petkit MAX2 標準版",
       "stale": false
@@ -337,25 +349,13 @@
     "wp016808": {
       "sale": 18788,
       "orig": 35493,
-      "stock": "in",
+      "stock": "out",
       "qty": null,
       "prev_sale": 17688,
       "last_change": "2026/11/21",
-      "listed": true,
+      "listed": false,
       "category": "litter",
       "title": "Petkit MAXPRO2 攝影版",
-      "stale": false
-    },
-    "wp012212": {
-      "sale": 2790,
-      "orig": 25177,
-      "stock": "in",
-      "qty": null,
-      "prev_sale": null,
-      "last_change": null,
-      "listed": true,
-      "category": "feeder",
-      "title": "Homerun&#x970D;&#x66FC;&#x20;&#x5BF5;&#x7269;&#x9935;&#x98DF;&#x5668;&#x28;&#x9676;&#x74F7;&#x29;&#x28;23.1&#x2A;19.5&#x2A;45.9&#x516C;&#x5206;&#x29;",
       "stale": false
     }
   }
