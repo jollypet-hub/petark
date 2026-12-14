@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-13T17:23:38.409218+08:00",
-  "generated_at_display": "2026/12/13 17:23（台灣時間）",
+  "generated_at": "2026-12-14T17:47:24.260487+08:00",
+  "generated_at_display": "2026/12/14 17:47（台灣時間）",
   "source": "shop.petpark.com.tw",
   "count": 29,
-  "listed": 18,
-  "delisted": 11,
+  "listed": 15,
+  "delisted": 14,
   "ok": 27,
   "fail": 2,
   "items": {
@@ -83,11 +83,11 @@
     "wp012212": {
       "sale": 2790,
       "orig": 25177,
-      "stock": "in",
+      "stock": "out",
       "qty": null,
       "prev_sale": null,
       "last_change": null,
-      "listed": true,
+      "listed": false,
       "category": "feeder",
       "title": "Homerun&#x970D;&#x66FC;&#x20;&#x5BF5;&#x7269;&#x9935;&#x98DF;&#x5668;&#x28;&#x9676;&#x74F7;&#x29;&#x28;23.1&#x2A;19.5&#x2A;45.9&#x516C;&#x5206;&#x29;",
       "stale": false
@@ -155,11 +155,11 @@
     "wp001388": {
       "sale": 1370,
       "orig": 25252,
-      "stock": "in",
+      "stock": "out",
       "qty": null,
       "prev_sale": null,
       "last_change": null,
-      "listed": true,
+      "listed": false,
       "category": "fountain",
       "title": "Homerun 無線水泵飲水機三代",
       "stale": false
@@ -208,7 +208,7 @@
       "qty": null,
       "prev_sale": 1688,
       "last_change": "2026/11/30",
-      "listed": true,
+      "listed": false,
       "category": "fountain",
       "title": "Peile 水分子智能飲水機 2.2L",
       "stale": false
