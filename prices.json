@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-17T09:59:50.195140+08:00",
-  "generated_at_display": "2026/12/17 09:59（台灣時間）",
+  "generated_at": "2026-12-18T09:06:29.657604+08:00",
+  "generated_at_display": "2026/12/18 09:06（台灣時間）",
   "source": "shop.petpark.com.tw",
   "count": 29,
-  "listed": 18,
-  "delisted": 11,
+  "listed": 17,
+  "delisted": 12,
   "ok": 27,
   "fail": 2,
   "items": {
@@ -159,7 +159,7 @@
       "qty": null,
       "prev_sale": null,
       "last_change": null,
-      "listed": true,
+      "listed": false,
       "category": "fountain",
       "title": "Homerun 無線水泵飲水機三代",
       "stale": false
