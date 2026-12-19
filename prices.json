@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T09:06:29.657604+08:00",
-  "generated_at_display": "2026/12/18 09:06（台灣時間）",
+  "generated_at": "2026-12-19T08:58:16.183548+08:00",
+  "generated_at_display": "2026/12/19 08:58（台灣時間）",
   "source": "shop.petpark.com.tw",
   "count": 29,
   "listed": 17,
@@ -155,7 +155,7 @@
     "wp001388": {
       "sale": 1370,
       "orig": 25252,
-      "stock": "in",
+      "stock": "out",
       "qty": null,
       "prev_sale": null,
       "last_change": null,
