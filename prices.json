@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-20T08:19:30.087439+08:00",
-  "generated_at_display": "2026/12/20 08:19（台灣時間）",
+  "generated_at": "2026-12-21T08:51:43.381413+08:00",
+  "generated_at_display": "2026/12/21 08:51（台灣時間）",
   "source": "shop.petpark.com.tw",
   "count": 29,
-  "listed": 17,
-  "delisted": 12,
+  "listed": 16,
+  "delisted": 13,
   "ok": 27,
   "fail": 2,
   "items": {
@@ -47,11 +47,11 @@
     "wp008433": {
       "sale": 4288,
       "orig": 12851,
-      "stock": "in",
+      "stock": "out",
       "qty": null,
       "prev_sale": 5965,
       "last_change": "2026/12/16",
-      "listed": true,
+      "listed": false,
       "category": "feeder",
       "title": "Petkit SOLO 攝影版",
       "stale": false
