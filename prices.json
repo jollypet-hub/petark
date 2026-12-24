@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-23T09:53:53.313583+08:00",
-  "generated_at_display": "2026/12/23 09:53（台灣時間）",
+  "generated_at": "2026-12-24T10:06:44.081488+08:00",
+  "generated_at_display": "2026/12/24 10:06（台灣時間）",
   "source": "shop.petpark.com.tw",
   "count": 29,
-  "listed": 16,
-  "delisted": 13,
+  "listed": 18,
+  "delisted": 11,
   "ok": 26,
   "fail": 3,
   "items": {
@@ -264,11 +264,11 @@
     "wp012155": {
       "sale": 1780,
       "orig": 1780,
-      "stock": "out",
+      "stock": "in",
       "qty": null,
       "prev_sale": 1599,
       "last_change": "2026/12/16",
-      "listed": false,
+      "listed": true,
       "category": "fountain",
       "title": "PetSnowy snow 智能飲水機",
       "stale": false
@@ -314,11 +314,11 @@
     "wp019640": {
       "sale": 2380,
       "orig": 42827,
-      "stock": "out",
+      "stock": "in",
       "qty": null,
       "prev_sale": null,
       "last_change": null,
-      "listed": false,
+      "listed": true,
       "category": "fountain",
       "title": "petsee S1 Pro 雙無線飲水機",
       "stale": false
