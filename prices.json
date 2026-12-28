@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-27T09:07:59.886941+08:00",
-  "generated_at_display": "2026/12/27 09:07（台灣時間）",
+  "generated_at": "2026-12-28T09:52:04.662185+08:00",
+  "generated_at_display": "2026/12/28 09:52（台灣時間）",
   "source": "shop.petpark.com.tw",
   "count": 29,
-  "listed": 12,
-  "delisted": 17,
+  "listed": 17,
+  "delisted": 12,
   "ok": 26,
   "fail": 3,
   "items": {
@@ -15,7 +15,7 @@
       "qty": null,
       "prev_sale": 7288,
       "last_change": "2026/11/21",
-      "listed": false,
+      "listed": true,
       "category": "feeder",
       "title": "Petkit 不鏽鋼餵食器 3L",
       "stale": false
@@ -27,7 +27,7 @@
       "qty": null,
       "prev_sale": 7688,
       "last_change": "2026/11/21",
-      "listed": false,
+      "listed": true,
       "category": "feeder",
       "title": "Petkit 不鏽鋼餵食器 5L",
       "stale": false
@@ -39,7 +39,7 @@
       "qty": null,
       "prev_sale": null,
       "last_change": null,
-      "listed": false,
+      "listed": true,
       "category": "feeder",
       "title": "Petkit&#x4F69;&#x5947;&#x20;&#x667A;&#x80FD;&#x5BF5;&#x7269;&#x9935;&#x98DF;&#x5668;SOLO&#x20;&#x6708;&#x5149;&#x767D;&#x20;&#x28;31.6&#x2A;16.7&#x2A;29.6&#x20;&#x516C;&#x5206;&#x29;",
       "stale": false
@@ -99,7 +99,7 @@
       "qty": null,
       "prev_sale": null,
       "last_change": null,
-      "listed": false,
+      "listed": true,
       "category": "feeder",
       "title": "Panasonic&#x20;&#x53F0;&#x7063;&#x88FD;&#x5BF5;&#x7269;&#x667A;&#x80FD;&#x8907;&#x5408;&#x5F0F;&#x651D;&#x5F71;&#x98F2;&#x6C34;&#x9935;&#x98DF;&#x6A5F;&#x20;CP-JNF04-W",
       "stale": false
@@ -123,7 +123,7 @@
       "qty": null,
       "prev_sale": 2399,
       "last_change": "2026/12/16",
-      "listed": false,
+      "listed": true,
       "category": "feeder",
       "title": "Maogougo 按鍵藍芽版",
       "stale": false
@@ -199,7 +199,7 @@
       "category": "fountain",
       "title": "Pawaii 無線飲水機 紅 2L",
       "stale": true,
-      "error": "HTTP Error 503: Service Temporarily Unavailable"
+      "error": "HTTP Error 404: Not Found"
     },
     "wp008960": {
       "sale": 1980,
@@ -296,7 +296,7 @@
       "category": "fountain",
       "title": "Mattte UVC無線馬達飲水機 v1.2",
       "stale": true,
-      "error": "HTTP Error 503: Service Temporarily Unavailable"
+      "error": "HTTP Error 404: Not Found"
     },
     "wp016908": {
       "sale": 1999,
@@ -309,7 +309,7 @@
       "category": "fountain",
       "title": "FURBULOUS CUBE 超濾飲水機",
       "stale": true,
-      "error": "HTTP Error 503: Service Temporarily Unavailable"
+      "error": "HTTP Error 404: Not Found"
     },
     "wp019640": {
       "sale": 2380,
