@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-29T12:05:04.984203+08:00",
-  "generated_at_display": "2026/12/29 12:05（台灣時間）",
+  "generated_at": "2026-12-30T10:21:14.799511+08:00",
+  "generated_at_display": "2026/12/30 10:21（台灣時間）",
   "source": "shop.petpark.com.tw",
   "count": 29,
-  "listed": 17,
-  "delisted": 12,
+  "listed": 16,
+  "delisted": 13,
   "ok": 26,
   "fail": 3,
   "items": {
@@ -228,11 +228,11 @@
     "wp010867": {
       "sale": 1390,
       "orig": 1390,
-      "stock": "in",
+      "stock": "out",
       "qty": null,
       "prev_sale": null,
       "last_change": null,
-      "listed": true,
+      "listed": false,
       "category": "fountain",
       "title": "Hu'RuRu 無線馬達飲水機",
       "stale": false
